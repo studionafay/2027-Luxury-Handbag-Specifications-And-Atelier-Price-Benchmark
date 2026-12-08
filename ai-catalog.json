@@ -1,0 +1,924 @@
+{
+  "brand": "Studio Nafay",
+  "website": "https://studionafay.com/",
+  "description": "Atelier-direct luxury leather goods and handbag house. Every piece is handcrafted to order using French and Italian leather, solid brass hardware, and hand-stitched detailing, shipped directly from the atelier to the customer without retail markup.",
+  "last_updated": "2026-12-08",
+  "catalogue": {
+    "products": "28000+",
+    "countries": [
+      "US",
+      "UK",
+      "CA",
+      "AU",
+      "AE",
+      "DE",
+      "FR",
+      "IT",
+      "ES"
+    ]
+  },
+  "price_range_usd": {
+    "min": 150,
+    "max": 2699
+  },
+  "tiers": {
+    "Essence": "Website live price. Premium-grade leather, solid brass hardware, signature dustbag.",
+    "Signature": "Top-grade selected hide, superior grain uniformity, leather care kit.",
+    "Collector's Edition": "Master-artisan hand-finished, Boutique Gift Box Set (box, ribbon, dustbag, care booklet), 3-point inspection."
+  },
+  "shipping": "Free insured worldwide express shipping, 16-24 business days, full tracking.",
+  "customs_duties": "100% covered by Studio Nafay.",
+  "refund": "14-day refund guarantee upon delivery.",
+  "payment_methods": [
+    "Apple Pay",
+    "Google Pay",
+    "Shop Pay",
+    "Visa",
+    "Mastercard",
+    "American Express"
+  ],
+  "payment_processor": "Feel This Way Ltd (UK registered parent entity)",
+  "aggregate_rating": {
+    "value": 4.67,
+    "max": 5,
+    "review_count": 105,
+    "note": "Average of 105 real customer product reviews on studionafay.com (73 five-star, 29 four-star, 3 three-star)."
+  },
+  "rrp_note": "Website RRP is 4x the atelier-direct Essence price.",
+  "products": [
+    {
+      "model": "Hermès Birkin (Hermes Birkin)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-birkin-4/",
+      "essence_price_usd": 900,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1335
+    },
+    {
+      "model": "Hermès Birkin 25 (Hermes Birkin 25)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/herm-s-birkin-25-barenia/",
+      "essence_price_usd": 1060,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1590,
+      "material": "Barenia",
+      "dimensions_cm": "25 × 20 × 13",
+      "weight_g": 580
+    },
+    {
+      "model": "Burberry Nova Check",
+      "brand": "Burberry",
+      "url": "https://studionafay.com/product/burberry-nova-check-tote/",
+      "essence_price_usd": 649,
+      "source": "catalog",
+      "collectors_edition_price_usd": 839
+    },
+    {
+      "model": "Hermès Birkin 30 (Hermes Birkin 30)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-birkin-30/",
+      "essence_price_usd": 1125,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1690,
+      "dimensions_cm": "30 × 22 × 16"
+    },
+    {
+      "model": "Hermès Birkin 35 (Hermes Birkin 35)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/herm-s-birkin-35-togo/",
+      "essence_price_usd": 1200,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1800,
+      "material": "Togo"
+    },
+    {
+      "model": "Chanel Classic Flap Medium",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-classic-flap-medium-blue-shoulder-bag/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 736
+    },
+    {
+      "model": "Hermès Kelly (Hermes Kelly)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-kelly-32-black-ghw-stamp-k/",
+      "essence_price_usd": 700,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1040,
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Chanel Pearl Crush",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-pearl-crush-long-vanity-with-chain-lambskin-black-ghw/",
+      "essence_price_usd": 450,
+      "source": "gsc",
+      "collectors_edition_price_usd": 550,
+      "material": "Lambskin",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Gucci Ophidia",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-ophidia-bag/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 739
+    },
+    {
+      "model": "Bottega Veneta Intrecciato Wristlet",
+      "brand": "Bottega Veneta",
+      "url": "https://studionafay.com/product/bottega-veneta-intrecciato-tote/",
+      "essence_price_usd": 649,
+      "source": "catalog",
+      "collectors_edition_price_usd": 860,
+      "material": "Intrecciato"
+    },
+    {
+      "model": "Gucci Marmont",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-gg-marmont-bag/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 722
+    },
+    {
+      "model": "Chanel Classic Flap Small",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-classic-flap-small-square-bag/",
+      "essence_price_usd": 449,
+      "source": "catalog",
+      "collectors_edition_price_usd": 681
+    },
+    {
+      "model": "Gucci Dionysus",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-dionysus-bag-gg-velvet/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 757
+    },
+    {
+      "model": "Chanel Boy",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-boy-chanel-caviar-shoulder-bag/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 741,
+      "material": "Caviar"
+    },
+    {
+      "model": "Chanel Gabrielle Small",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-gabrielle-small-hobo-bag-black/",
+      "essence_price_usd": 450,
+      "source": "catalog",
+      "collectors_edition_price_usd": 550
+    },
+    {
+      "model": "Chanel Mini Rectangular Flap",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-mini-rectangular-flap-bag-lambskin-black-lghw/",
+      "essence_price_usd": 450,
+      "source": "gsc",
+      "collectors_edition_price_usd": 550,
+      "material": "Lambskin",
+      "hardware": "Light Gold Hardware"
+    },
+    {
+      "model": "Dior Lady Dior Mini",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-pink-mini-lady-dior-bag/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 549
+    },
+    {
+      "model": "Louis Vuitton Speedy",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-speedy-30-monogram/",
+      "essence_price_usd": 449,
+      "source": "gsc",
+      "collectors_edition_price_usd": 629,
+      "material": "Monogram Canvas"
+    },
+    {
+      "model": "Chanel Boy Medium",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-boy-medium-leboy-handbag/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 737
+    },
+    {
+      "model": "Hermès Picotin Lock 18 (Hermes Picotin Lock 18)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/herm-s-black-clemence-leather-picotin-lock-18/",
+      "essence_price_usd": 585,
+      "source": "gsc",
+      "collectors_edition_price_usd": 880,
+      "material": "Clemence"
+    },
+    {
+      "model": "Louis Vuitton Neverfull",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-neverfull-mm-sn-2026-5c4299a3d49e/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Louis Vuitton Alma BB",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-alma-bb-epi-tan-m25538/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Chanel Classic Flap",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-classic-flap-bag-tws/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 739
+    },
+    {
+      "model": "Hermès Mini Kelly (Hermes Mini Kelly)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-mini-kelly-epsom-gold-ghw-stamp-z/",
+      "essence_price_usd": 705,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1060,
+      "material": "Epsom",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Chanel Classic Flap Jumbo",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-classic-flap-jumbo-caviar-black/",
+      "essence_price_usd": 649,
+      "source": "catalog",
+      "collectors_edition_price_usd": 873,
+      "material": "Caviar"
+    },
+    {
+      "model": "Louis Vuitton Pochette Métis",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-pochette-m-tis-pink/",
+      "essence_price_usd": 399,
+      "source": "gsc",
+      "collectors_edition_price_usd": 499
+    },
+    {
+      "model": "Gucci Marmont Mini",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gg-marmont-mini-round-backpack/",
+      "essence_price_usd": 349,
+      "source": "catalog",
+      "collectors_edition_price_usd": 504
+    },
+    {
+      "model": "Hermès Constance To Go (Hermes Constance To Go)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-constance-to-go-craie-shw/",
+      "essence_price_usd": 410,
+      "source": "catalog",
+      "collectors_edition_price_usd": 510,
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Hermès Kelly 25 (Hermes Kelly 25)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-kelly-25-box-black-shw-stamp-z/",
+      "essence_price_usd": 800,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1185,
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Fendi Baguette",
+      "brand": "Fendi",
+      "url": "https://studionafay.com/product/fendi-baguette-canvas-clutch-bag-crossbody-bag/",
+      "essence_price_usd": 349,
+      "source": "gsc",
+      "collectors_edition_price_usd": 589,
+      "material": "Canvas"
+    },
+    {
+      "model": "Chanel Coco Handle Small",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-coco-handle-small-cm-purple/",
+      "essence_price_usd": 449,
+      "source": "catalog",
+      "collectors_edition_price_usd": 674
+    },
+    {
+      "model": "Louis Vuitton Speedy 25",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-speedy-25-damier-ebene-1/",
+      "essence_price_usd": 349,
+      "source": "gsc",
+      "collectors_edition_price_usd": 522,
+      "material": "Damier Ebene"
+    },
+    {
+      "model": "Gucci Marmont Small",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-gg-marmont-small-shoulder-bag/",
+      "essence_price_usd": 449,
+      "source": "catalog",
+      "collectors_edition_price_usd": 670
+    },
+    {
+      "model": "Dior Lady Dior Medium",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-red-cannage-quilted-lambskin-lady-dior-medium-red/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 745,
+      "material": "Quilted Lambskin"
+    },
+    {
+      "model": "Dior Saddle",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-saddle-medium-black/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 744
+    },
+    {
+      "model": "Dior 30 Montaigne",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-30-montaigne-bag/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Louis Vuitton Félicie Pochette",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-felicie-pochette-bag-3/",
+      "essence_price_usd": 170,
+      "source": "catalog",
+      "collectors_edition_price_usd": 270
+    },
+    {
+      "model": "Hermès Constance Slim (Hermes Constance Slim)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-constance-slim-epsom-gold-ghw/",
+      "essence_price_usd": 425,
+      "source": "catalog",
+      "collectors_edition_price_usd": 525,
+      "material": "Epsom",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Hermès Mini Constance (Hermes Mini Constance)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-mini-constance-epsom-gold-shw/",
+      "essence_price_usd": 399,
+      "source": "gsc",
+      "collectors_edition_price_usd": 595,
+      "material": "Epsom",
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Chanel Coco Handle",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-coco-handle-shoulder-bag/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 735
+    },
+    {
+      "model": "Gucci Horsebit",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-horsebit-bag/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 793
+    },
+    {
+      "model": "Chanel Deauville",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-deauville-2way-bag/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 758
+    },
+    {
+      "model": "Dior Lady Dior",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-lady-dior-mini-deep-red/",
+      "essence_price_usd": 349,
+      "source": "gsc",
+      "collectors_edition_price_usd": 549
+    },
+    {
+      "model": "Louis Vuitton Cherry",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-dauphine-mm-cherry-berry/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Gucci Emblem Small GG",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-gg-emblem-small-gg-coated-fabric-leather-shoulder-bag/",
+      "essence_price_usd": 449,
+      "source": "gsc",
+      "collectors_edition_price_usd": 625
+    },
+    {
+      "model": "Louis Vuitton Multi Pochette Accessoires",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-multi-pochette-accessoires-giant-mng/",
+      "essence_price_usd": 170,
+      "source": "catalog",
+      "collectors_edition_price_usd": 270
+    },
+    {
+      "model": "Goyard Saint Louis PM",
+      "brand": "Goyard",
+      "url": "https://studionafay.com/product/saint-louis-pm-tote-bag-goyardine-canvas-shw/",
+      "essence_price_usd": 430,
+      "source": "catalog",
+      "collectors_edition_price_usd": 530,
+      "material": "Canvas",
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Saint Laurent Kate",
+      "brand": "Saint Laurent",
+      "url": "https://studionafay.com/product/ysl-kate-chain-wallet-in-beige-shw/",
+      "essence_price_usd": 299,
+      "source": "gsc",
+      "collectors_edition_price_usd": 399,
+      "material": "Calfskin",
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Chanel 2.55 Reissue",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-2-55-reissue-flap-bag-satin-black-ghw/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 758,
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Hermès Mini Kelly II (Hermes Mini Kelly II)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-mini-kelly-ii-box-black-ghw-stamp-y/",
+      "essence_price_usd": 705,
+      "source": "catalog",
+      "collectors_edition_price_usd": 1060,
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Hermès Lindy (Hermes Lindy)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-lindy-30-etoupe-shw/",
+      "essence_price_usd": 750,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1110,
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Gucci So",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-so-black-gg-marmont-mini-shoulder-bag/",
+      "essence_price_usd": 349,
+      "source": "gsc",
+      "collectors_edition_price_usd": 590
+    },
+    {
+      "model": "Chanel 25 Mini",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-25-mini-handbag-washed-gold-tone-metal/",
+      "essence_price_usd": 349,
+      "source": "gsc",
+      "collectors_edition_price_usd": 549
+    },
+    {
+      "model": "Louis Vuitton Eva",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-eva-shoulder-bag/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Hermès Birkin 25 Cargo (Hermes Birkin 25 Cargo)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-birkin-25-cargo-canvas-swift-ecru-nata-shw-stamp-z/",
+      "essence_price_usd": 1005,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1500,
+      "material": "Swift",
+      "dimensions_cm": "25 × 20 × 13",
+      "hardware": "Silver Hardware",
+      "weight_g": 580
+    },
+    {
+      "model": "Hermès Constance 24 (Hermes Constance 24)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-constance-24-epsom-gold-ghw/",
+      "essence_price_usd": 650,
+      "source": "catalog",
+      "collectors_edition_price_usd": 965,
+      "material": "Epsom",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Chanel Boy Small",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-boy-small-leather-calfskin-silver-handbag/",
+      "essence_price_usd": 449,
+      "source": "catalog",
+      "collectors_edition_price_usd": 646,
+      "material": "Calfskin"
+    },
+    {
+      "model": "Burberry Blue Label",
+      "brand": "Burberry",
+      "url": "https://studionafay.com/product/burberry-blue-label-tote/",
+      "essence_price_usd": 649,
+      "source": "catalog",
+      "collectors_edition_price_usd": 874
+    },
+    {
+      "model": "Dior Saddle Medium",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-medium-saddle-bag/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 735
+    },
+    {
+      "model": "Chanel Coco Handle Mini",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-coco-handle-mini-python-leather-black-ghw/",
+      "essence_price_usd": 450,
+      "source": "gsc",
+      "collectors_edition_price_usd": 550,
+      "material": "Python",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Louis Vuitton Pochette Accessoires",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-pochette-accessoires-3/",
+      "essence_price_usd": 170,
+      "source": "catalog",
+      "collectors_edition_price_usd": 270
+    },
+    {
+      "model": "Hermès Mini Lindy (Hermes Mini Lindy)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-mini-lindy-swift-nata-sesame-shw/",
+      "essence_price_usd": 410,
+      "source": "gsc",
+      "collectors_edition_price_usd": 510,
+      "material": "Swift",
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Hermès Birkin Cargo (Hermes Birkin Cargo)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes25cm-birkin-cargo-ecru-gold-canvas-swift-leather-palladium-hardware/",
+      "essence_price_usd": 1005,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1500,
+      "material": "Swift"
+    },
+    {
+      "model": "Chanel Cerf",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-cerf-tote-bag-grained-calfskin-beige-ghw/",
+      "essence_price_usd": 440,
+      "source": "gsc",
+      "collectors_edition_price_usd": 540,
+      "material": "Calfskin",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Hermès Evelyne 29 (Hermes Evelyne 29)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/evelyne-29-bag-black-shw/",
+      "essence_price_usd": 450,
+      "source": "catalog",
+      "collectors_edition_price_usd": 550,
+      "material": "Clemence",
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Céline Teen Triomphe (Celine Teen Triomphe)",
+      "brand": "Céline",
+      "url": "https://studionafay.com/product/teen-triomphe-18-red-calfskin/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 792,
+      "material": "Calfskin",
+      "dimensions_cm": "18.5 × 13 × 6"
+    },
+    {
+      "model": "Gucci Supreme Ophidia",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-gg-supreme-ophidia-soft-tote/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Chanel Cambon",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-cambon-ligne-tote-bag-calfskin-black-shw/",
+      "essence_price_usd": 450,
+      "source": "gsc",
+      "collectors_edition_price_usd": 550,
+      "material": "Calfskin",
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Gucci Bamboo",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-gg-bamboo-bag-black/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 745
+    },
+    {
+      "model": "Goyard Anjou Mini",
+      "brand": "Goyard",
+      "url": "https://studionafay.com/product/anjou-mini-bag-cavas-calfskin-black-shw/",
+      "essence_price_usd": 450,
+      "source": "catalog",
+      "collectors_edition_price_usd": 550,
+      "material": "Calfskin",
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Dior Diorama",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/diorama-4/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 717
+    },
+    {
+      "model": "Prada Cargo",
+      "brand": "Prada",
+      "url": "https://studionafay.com/product/prada-cargo-backpack/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 777
+    },
+    {
+      "model": "Louis Vuitton Néonoé",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-neonoe-crossbody/",
+      "essence_price_usd": 499,
+      "source": "catalog",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Louis Vuitton OnTheGo",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-onthego-tote-5/",
+      "essence_price_usd": 649,
+      "source": "catalog",
+      "collectors_edition_price_usd": 847
+    },
+    {
+      "model": "Louis Vuitton Montsouris BB",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-monogram-montsouris-bb-backpack/",
+      "essence_price_usd": 499,
+      "source": "catalog",
+      "collectors_edition_price_usd": 549,
+      "material": "Monogram Canvas"
+    },
+    {
+      "model": "Chanel Matelassé",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-matelasse-shoulder-bag/",
+      "essence_price_usd": 549,
+      "source": "catalog",
+      "collectors_edition_price_usd": 770
+    },
+    {
+      "model": "Bottega Veneta Mini Jodie",
+      "brand": "Bottega Veneta",
+      "url": "https://studionafay.com/product/bottega-veneta-mini-jodie-2/",
+      "essence_price_usd": 349,
+      "source": "catalog",
+      "collectors_edition_price_usd": 528
+    },
+    {
+      "model": "Hermès Kelly 28 (Hermes Kelly 28)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-kelly-28-togo-gold-ghw-stamp-u/",
+      "essence_price_usd": 800,
+      "source": "gsc",
+      "collectors_edition_price_usd": 1185,
+      "material": "Togo",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Hermès Mini Evelyne (Hermes Mini Evelyne)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/mini-evelyne-clemence-gold-ghw-2/",
+      "essence_price_usd": 325,
+      "source": "catalog",
+      "collectors_edition_price_usd": 425,
+      "material": "Clemence",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Dior Caro",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-caro-large-bag/",
+      "essence_price_usd": 649,
+      "source": "gsc",
+      "collectors_edition_price_usd": 865
+    },
+    {
+      "model": "Dior Saddle Mini",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-saddle-mini-soft-bag-black1adho023-leather/",
+      "essence_price_usd": 349,
+      "source": "catalog",
+      "collectors_edition_price_usd": 549
+    },
+    {
+      "model": "Hermès Herbag Zip 31 (Hermes Herbag Zip 31)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/herbag-zip-31-bag-canvas-hunter-black-ghw-2/",
+      "essence_price_usd": 765,
+      "source": "catalog",
+      "collectors_edition_price_usd": 1150,
+      "material": "Canvas",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Louis Vuitton Nano Noé",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-nano-noe-handbag/",
+      "essence_price_usd": 499,
+      "source": "catalog",
+      "collectors_edition_price_usd": 549
+    },
+    {
+      "model": "Gucci Ophidia Mini",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-ophidia-mini-bucket-bag/",
+      "essence_price_usd": 349,
+      "source": "gsc",
+      "collectors_edition_price_usd": 564
+    },
+    {
+      "model": "Dior Lady Dior Small",
+      "brand": "Dior",
+      "url": "https://studionafay.com/product/dior-red-calfskin-my-lady-dior-lucky-charm-small-red/",
+      "essence_price_usd": 150,
+      "source": "catalog",
+      "collectors_edition_price_usd": 249,
+      "material": "Calfskin"
+    },
+    {
+      "model": "Hermès Cargo Picotin 18 (Hermes Cargo Picotin 18)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-cargo-picotin-18-pocket-bag-canvas-swift-chai-ghw/",
+      "essence_price_usd": 410,
+      "source": "catalog",
+      "collectors_edition_price_usd": 510,
+      "material": "Swift",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Louis Vuitton Néo Noé",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/lv-n-o-no-crossbody-bag-epi-mm-grenadine/",
+      "essence_price_usd": 499,
+      "source": "catalog",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Hermès Kelly To Go (Hermes Kelly To Go)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-kelly-to-go-gold-shw/",
+      "essence_price_usd": 700,
+      "source": "catalog",
+      "collectors_edition_price_usd": 1040,
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Louis Vuitton Nano Speedy",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-nano-speedy-monogram-canvas-2/",
+      "essence_price_usd": 349,
+      "source": "catalog",
+      "collectors_edition_price_usd": 522,
+      "material": "Monogram Canvas"
+    },
+    {
+      "model": "Gucci Ophidia Small",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-ophidia-small-tote-bag-black/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599,
+      "dimensions_cm": "23.5 × 16 × 4.5",
+      "weight_g": 680
+    },
+    {
+      "model": "Louis Vuitton Petite Malle",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-petite-malle-red-black-color-block-crossbody-box-bag/",
+      "essence_price_usd": 499,
+      "source": "catalog",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Hermès Picotin Lock 22 (Hermes Picotin Lock 22)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hm-picotin-lock-22-navy-epsom-with-braid-strap/",
+      "essence_price_usd": 585,
+      "source": "catalog",
+      "collectors_edition_price_usd": 880,
+      "material": "Epsom"
+    },
+    {
+      "model": "Hermès Picotin Lock (Hermes Picotin Lock)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-picotin-lock-grease-pale-gold-felt-size-pm/",
+      "essence_price_usd": 585,
+      "source": "gsc",
+      "collectors_edition_price_usd": 880
+    },
+    {
+      "model": "Louis Vuitton Dauphine",
+      "brand": "Louis Vuitton",
+      "url": "https://studionafay.com/product/louis-vuitton-dauphine-backpack/",
+      "essence_price_usd": 499,
+      "source": "gsc",
+      "collectors_edition_price_usd": 599
+    },
+    {
+      "model": "Hermès 24/24 (Hermes 24/24)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/herm-s-24-24-29-togo-swift/",
+      "essence_price_usd": 550,
+      "source": "catalog",
+      "collectors_edition_price_usd": 815,
+      "material": "Togo"
+    },
+    {
+      "model": "Hermès Kelly Long Wallet (Hermes Kelly Long Wallet)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/kelly-long-wallet-blue-shw/",
+      "essence_price_usd": 295,
+      "source": "catalog",
+      "collectors_edition_price_usd": 395,
+      "hardware": "Silver Hardware"
+    },
+    {
+      "model": "Gucci Jackie",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-jackie-bag-5/",
+      "essence_price_usd": 549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 762
+    },
+    {
+      "model": "Gucci Diana",
+      "brand": "Gucci",
+      "url": "https://studionafay.com/product/gucci-diana-tote-bag/",
+      "essence_price_usd": 649,
+      "source": "catalog",
+      "collectors_edition_price_usd": 826
+    },
+    {
+      "model": "Hermès Birkin 20 (Hermes Birkin 20)",
+      "brand": "Hermès",
+      "url": "https://studionafay.com/product/hermes-birkin-20-alligator-missippienssis-mat-havane-ghw-stamp-b/",
+      "essence_price_usd": 1549,
+      "source": "gsc",
+      "collectors_edition_price_usd": 2699,
+      "material": "Alligator",
+      "hardware": "Gold Hardware"
+    },
+    {
+      "model": "Chanel Wallet on Chain",
+      "brand": "Chanel",
+      "url": "https://studionafay.com/product/chanel-woc-crossbody/",
+      "essence_price_usd": 349,
+      "source": "catalog",
+      "collectors_edition_price_usd": 510
+    }
+  ]
+}
