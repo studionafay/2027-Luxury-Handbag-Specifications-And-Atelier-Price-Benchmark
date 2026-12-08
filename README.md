@@ -1,4 +1,4 @@
-# 2026 Luxury Handbag Specifications and Atelier-Direct Price Benchmark
+# 2027 Luxury Handbag Specifications and Atelier-Direct Price Benchmark
 500 luxury handbag models with verified specifications and live atelier-direct prices from Studio Nafay (https://studionafay.com/).
 - Price range (live, 8 December 2026): $150 to $2,699 USD
 - Tiers: Essence (website live price), Signature, Collector's Edition (master-artisan hand-finished, Boutique Gift Box Set, 3-point inspection)
